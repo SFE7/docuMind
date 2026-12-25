@@ -29,9 +29,18 @@ _ocr_engine = None
 def _get_ocr_engine():
     global _ocr_engine
     if _ocr_engine is None:
+        os.environ.setdefault("FLAGS_use_mkldnn", "0")
+        os.environ.setdefault("FLAGS_enable_pir_api", "0")
+        os.environ.setdefault("PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK", "True")
         from paddleocr import PaddleOCR
 
-        _ocr_engine = PaddleOCR(use_angle_cls=True, lang="en")
+        _ocr_engine = PaddleOCR(
+            use_doc_orientation_classify=False,
+            use_doc_unwarping=False,
+            use_textline_orientation=False,
+            lang="en",
+            enable_mkldnn=False,
+        )
     return _ocr_engine
 
 
@@ -43,7 +52,7 @@ def _get_llm_client() -> tuple[OpenAI, str]:
         "GEMINI_BASE_URL",
         "https://generativelanguage.googleapis.com/v1beta/openai/",
     )
-    model = os.getenv("LLM_MODEL", "gemini-2.5-flash")
+    model = os.getenv("LLM_MODEL", "gemini-3.5-flash-lite")
     return OpenAI(api_key=api_key, base_url=base_url), model
 
 

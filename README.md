@@ -1,79 +1,58 @@
-# DocuMind
+#### 📄 [DocuMind](https://github.com/SFE7/docuMind)
 
-DocuMind is a minimal app for invoice extraction, rule-based validation, review, and page-cited RAG chat.
+An invoice extraction, validation, and document Q&A platform where users upload invoice PDFs or images, extract structured fields with either OCR + LLM or Vision LLM, review rule-based warnings, edit and approve/reject results, and chat with each document with page citations. Built with a FastAPI AI service, a Spring Boot backend, an Angular web app, and PostgreSQL + pgvector.
 
-## Architecture
+> [!IMPORTANT]
+> **This project is NOT about frontend design.**
+> The Angular UI is intentionally bare-bones and minimal — it exists solely as a thin test harness to upload invoices, view extracted fields/warnings, approve or reject documents, and interact with the RAG chat. **All real focus is on the AI extraction pipeline (`ocr` vs `vision`), rule-based validation, pgvector RAG with page citations, evaluation benchmark, and Spring Boot backend orchestration.**
 
-```mermaid
-flowchart LR
-    U["Browser (localhost:4200)"] --> FE["frontend (Angular + Nginx)"]
-    FE -- "/api/*" --> BE["backend (Spring Boot :8080)"]
-    BE --> DB[("db (PostgreSQL + pgvector :5432)")]
-    BE --> AI["ai-service (FastAPI :8000)"]
-    AI --> DB
-    AI --> LLM["Gemini API (OpenAI-compatible endpoint)"]
-```
+<p align="center">
+  <img src="assets/documind-review.png" alt="DocuMind invoice review page" width="100%">
+</p>
 
-- **`frontend/`** — Angular app served by Nginx. Provides the upload/document list page and the review page (document preview, editable fields, warnings, approve/reject buttons, and chat). Proxies `/api/` to `backend`.
-- **`backend/`** — Spring Boot API (Java 21) backed by PostgreSQL. Orchestrates document uploads, async calls to `ai-service`, field edits, approve/reject decisions, and chat forwarding.
-- **`ai-service/`** — FastAPI service providing:
-  - `POST /extract` — extracts `invoice_number`, `supplier`, `client`, `issue_date`, `due_date`, `subtotal`, `tax`, `total`, and `currency` (each with a 1-based page number) using either `"ocr"` (PaddleOCR + LLM) or `"vision"` (page image sent directly to LLM), plus rule-based checks (`missing_field`, `total_mismatch`, `due_date_before_issue_date`).
-  - `POST /ingest` — chunks document text per page, embeds it, and stores vectors in pgvector.
-  - `POST /chat` — retrieves top matching chunks from pgvector and answers strictly from document excerpts with `[Page N]` citations.
-- **`db`** — `pgvector/pgvector:pg16` storing application tables and `document_chunks` embeddings.
-- **`data/`** — Synthetic invoice dataset generator (`generate_invoices.py`), 40 PDFs (`data/invoices/`), ground-truth JSONs (`data/ground-truth/`), and 8 intentional error cases (`data/errors.json`).
-- **`evaluate.py`** — Compares `"ocr"` and `"vision"` against `data/ground-truth/` and writes metrics to `docs/results.md`.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/documind-upload.gif" alt="DocuMind upload and async extraction" width="100%"><br>
+      <sub><b>Upload & async extraction</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/documind-validation.gif" alt="DocuMind validation warnings and approval" width="100%"><br>
+      <sub><b>Validation & review workflow</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="assets/documind-chat.gif" alt="DocuMind page-cited RAG chat" width="100%"><br>
+      <sub><b>Page-cited RAG chat</b></sub>
+    </td>
+  </tr>
+</table>
 
-## Setup
+**Key technologies & concepts:**
+- FastAPI AI service for structured invoice extraction (`ocr` via PaddleOCR + LLM and `vision` via page images)
+- Rule-based validation checks (`missing_field`, `total_mismatch`, `due_date_before_issue_date`)
+- RAG chat powered by pgvector embeddings with `[Page N]` citations
+- Spring Boot backend (Java 21) with async processing and PostgreSQL persistence
+- Angular web frontend served by Nginx with `/api/` reverse proxying
+- Gemini API via OpenAI-compatible endpoint (`gemini-3.5-flash-lite` & `gemini-embedding-001`)
+- Docker Compose orchestration for all 4 services
+- Synthetic dataset generator (`40` PDFs, ground-truth JSONs, `8` intentional errors) & `evaluate.py` benchmark
 
-### 1. Configure environment variables
+## Quick Start
 
 ```powershell
-Copy-Item .env.example .env
-```
-
-Edit `.env` and set at least:
-- `POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_DB`
-- `GEMINI_API_KEY` (from Google AI Studio)
-- Optionally `GEMINI_BASE_URL` (default `https://generativelanguage.googleapis.com/v1beta/openai/`), `LLM_MODEL` (default `gemini-2.5-flash`), and `EMBEDDING_MODEL` (default `gemini-embedding-001`)
-
-### 2. Start everything with Docker Compose
-
-```powershell
+Copy-Item .env.example .env   # add your GEMINI_API_KEY and DB credentials
 docker compose up --build
 ```
 
-Services:
-- Frontend UI: `http://localhost:4200`
+- Frontend: `http://localhost:4200`
 - Backend API: `http://localhost:8080`
-- AI Service (Swagger docs): `http://localhost:8000/docs`
+- AI Service (Swagger): `http://localhost:8000/docs`
 - PostgreSQL + pgvector: `localhost:5432`
 
-To stop:
-
-```powershell
-docker compose down
-```
-
-### 3. Generate test data (optional — already generated in `data/`)
-
-```powershell
-python data/generate_invoices.py
-```
-
-## Comparison Results (`ocr` vs `vision`)
-
-Run the evaluation script once `ai-service` is running with a valid `GEMINI_API_KEY`:
+## Evaluation (`ocr` vs `vision`)
 
 ```powershell
 python evaluate.py
 ```
 
-This writes the full comparison (macro precision, recall, F1, seconds per page, percentage of documents with an error, and per-field metrics) to `docs/results.md`.
-
-| Method | Macro Precision | Macro Recall | Macro F1 | Seconds / Page | Docs with Error (%) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| `ocr` | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ |
-| `vision` | _pending run_ | _pending run_ | _pending run_ | _pending run_ | _pending run_ |
-
-Once `docs/results.md` is generated, copy its Summary table here.
+Writes precision, recall, F1 per field, seconds per page, and error rate to `docs/results.md`.
