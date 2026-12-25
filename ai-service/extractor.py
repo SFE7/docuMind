@@ -36,11 +36,14 @@ def _get_ocr_engine():
 
 
 def _get_llm_client() -> tuple[OpenAI, str]:
-    api_key = os.getenv("OPENAI_API_KEY")
+    api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
-        raise RuntimeError("OPENAI_API_KEY is not set in environment or .env")
-    base_url = os.getenv("OPENAI_BASE_URL") or None
-    model = os.getenv("LLM_MODEL", "gpt-4o-mini")
+        raise RuntimeError("GEMINI_API_KEY is not set in environment or .env")
+    base_url = os.getenv(
+        "GEMINI_BASE_URL",
+        "https://generativelanguage.googleapis.com/v1beta/openai/",
+    )
+    model = os.getenv("LLM_MODEL", "gemini-2.5-flash")
     return OpenAI(api_key=api_key, base_url=base_url), model
 
 

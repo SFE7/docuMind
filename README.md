@@ -11,7 +11,7 @@ flowchart LR
     BE --> DB[("db (PostgreSQL + pgvector :5432)")]
     BE --> AI["ai-service (FastAPI :8000)"]
     AI --> DB
-    AI --> LLM["OpenAI-compatible LLM & Embeddings"]
+    AI --> LLM["Gemini API (OpenAI-compatible endpoint)"]
 ```
 
 - **`frontend/`** — Angular app served by Nginx. Provides the upload/document list page and the review page (document preview, editable fields, warnings, approve/reject buttons, and chat). Proxies `/api/` to `backend`.
@@ -34,8 +34,8 @@ Copy-Item .env.example .env
 
 Edit `.env` and set at least:
 - `POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_DB`
-- `OPENAI_API_KEY`
-- Optionally `OPENAI_BASE_URL`, `LLM_MODEL` (default `gpt-4o-mini`), and `EMBEDDING_MODEL` (default `text-embedding-3-small`)
+- `GEMINI_API_KEY` (from Google AI Studio)
+- Optionally `GEMINI_BASE_URL` (default `https://generativelanguage.googleapis.com/v1beta/openai/`), `LLM_MODEL` (default `gemini-2.5-flash`), and `EMBEDDING_MODEL` (default `gemini-embedding-001`)
 
 ### 2. Start everything with Docker Compose
 
@@ -63,7 +63,7 @@ python data/generate_invoices.py
 
 ## Comparison Results (`ocr` vs `vision`)
 
-Run the evaluation script once `ai-service` is running with a valid `OPENAI_API_KEY`:
+Run the evaluation script once `ai-service` is running with a valid `GEMINI_API_KEY`:
 
 ```powershell
 python evaluate.py

@@ -45,7 +45,7 @@ def _connect() -> psycopg.Connection:
 
 def _embed(texts: list[str]) -> list[list[float]]:
     client, _ = _get_llm_client()
-    model = os.getenv("EMBEDDING_MODEL", "text-embedding-3-small")
+    model = os.getenv("EMBEDDING_MODEL", "gemini-embedding-001")
     response = client.embeddings.create(model=model, input=texts)
     return [item.embedding for item in response.data]
 
