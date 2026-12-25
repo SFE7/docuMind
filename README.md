@@ -13,15 +13,15 @@ An invoice extraction, validation, and document Q&A platform where users upload 
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="assets/documind-upload.gif" alt="DocuMind upload and async extraction" width="100%"><br>
+      <img src="assets/documind-upload.png" alt="DocuMind upload and document list" width="100%"><br>
       <sub><b>Upload & async extraction</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="assets/documind-validation.gif" alt="DocuMind validation warnings and approval" width="100%"><br>
+      <img src="assets/documind-validation.png" alt="DocuMind validation warnings and approval" width="100%"><br>
       <sub><b>Validation & review workflow</b></sub>
     </td>
     <td align="center" width="33%">
-      <img src="assets/documind-chat.gif" alt="DocuMind page-cited RAG chat" width="100%"><br>
+      <img src="assets/documind-chat.png" alt="DocuMind page-cited RAG chat" width="100%"><br>
       <sub><b>Page-cited RAG chat</b></sub>
     </td>
   </tr>

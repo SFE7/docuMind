@@ -1,6 +1,8 @@
 package com.documind;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
+import org.springframework.core.io.FileSystemResource;
+import org.springframework.core.io.Resource;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
@@ -69,7 +71,7 @@ public class DocumentController {
     }
 
     @GetMapping("/{id}/file")
-    public ResponseEntity<byte[]> getFile(@PathVariable UUID id) throws IOException {
+    public ResponseEntity<Resource> getFile(@PathVariable UUID id) {
         DocumentEntity entity = findOrThrow(id);
         Path path = STORAGE_DIR.resolve(id.toString());
         if (!Files.exists(path)) {
@@ -79,10 +81,12 @@ public class DocumentController {
         if (entity.getContentType() != null && !entity.getContentType().isBlank()) {
             mediaType = MediaType.parseMediaType(entity.getContentType());
         }
+        Resource resource = new FileSystemResource(path);
         return ResponseEntity.ok()
                 .contentType(mediaType)
+                .header(HttpHeaders.ACCEPT_RANGES, "bytes")
                 .header(HttpHeaders.CONTENT_DISPOSITION, "inline; filename=\"" + entity.getFilename() + "\"")
-                .body(Files.readAllBytes(path));
+                .body(resource);
     }
 
     @PutMapping("/{id}/fields")
