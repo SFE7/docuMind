@@ -1,0 +1,58 @@
+[
+  {
+    "file": "invoice_004.pdf",
+    "ground_truth": "invoice_004.json",
+    "invoice_number": null,
+    "error_type": "missing_field",
+    "description": "Missing invoice_number"
+  },
+  {
+    "file": "invoice_009.pdf",
+    "ground_truth": "invoice_009.json",
+    "invoice_number": "DM-2025-0009",
+    "error_type": "missing_field",
+    "description": "Missing due_date"
+  },
+  {
+    "file": "invoice_014.pdf",
+    "ground_truth": "invoice_014.json",
+    "invoice_number": "DM-2025-0014",
+    "error_type": "missing_field",
+    "description": "Missing client"
+  },
+  {
+    "file": "invoice_019.pdf",
+    "ground_truth": "invoice_019.json",
+    "invoice_number": "FAC-2025-0019",
+    "error_type": "total_mismatch",
+    "description": "Total does not equal subtotal + tax (+47.50)"
+  },
+  {
+    "file": "invoice_023.pdf",
+    "ground_truth": "invoice_023.json",
+    "invoice_number": "DM-2025-0023",
+    "error_type": "missing_field",
+    "description": "Missing currency"
+  },
+  {
+    "file": "invoice_028.pdf",
+    "ground_truth": "invoice_028.json",
+    "invoice_number": "INV-2025-0028",
+    "error_type": "date_inconsistency",
+    "description": "due_date is earlier than issue_date"
+  },
+  {
+    "file": "invoice_033.pdf",
+    "ground_truth": "invoice_033.json",
+    "invoice_number": "FAC-2025-0033",
+    "error_type": "missing_field",
+    "description": "Missing tax"
+  },
+  {
+    "file": "invoice_038.pdf",
+    "ground_truth": "invoice_038.json",
+    "invoice_number": "FAC-2025-0038",
+    "error_type": "total_mismatch",
+    "description": "Total does not equal subtotal + tax (-23.00)"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "invoice_number": "BILL-2025-0011",
+  "supplier": "Kestrel Logistics Ltd",
+  "client": "Cobalt Robotics",
+  "issue_date": "2025-05-16",
+  "due_date": "2025-06-30",
+  "subtotal": 1309.1,
+  "tax": 196.36,
+  "total": 1505.46,
+  "currency": "USD"
+}

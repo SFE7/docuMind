@@ -1,0 +1,11 @@
+{
+  "invoice_number": "INV-2025-0021",
+  "supplier": "Solstice Design Studio",
+  "client": "Tamarind Foods Ltd",
+  "issue_date": "2025-08-07",
+  "due_date": "2025-10-06",
+  "subtotal": 6880.23,
+  "tax": 1376.05,
+  "total": 8256.28,
+  "currency": "GBP"
+}

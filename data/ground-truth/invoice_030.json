@@ -1,0 +1,11 @@
+{
+  "invoice_number": "DM-2025-0030",
+  "supplier": "Solstice Design Studio",
+  "client": "Helios Energy Corp.",
+  "issue_date": "2025-10-01",
+  "due_date": "2025-10-22",
+  "subtotal": 3662.32,
+  "tax": 183.12,
+  "total": 3845.44,
+  "currency": "EUR"
+}

@@ -1,0 +1,11 @@
+{
+  "invoice_number": "FAC-2025-0018",
+  "supplier": "Vektor Hardware GmbH",
+  "client": "Orchid Hospitality",
+  "issue_date": "2025-06-19",
+  "due_date": "2025-08-18",
+  "subtotal": 5568.58,
+  "tax": 278.43,
+  "total": 5847.01,
+  "currency": "EUR"
+}

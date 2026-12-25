@@ -1,0 +1,11 @@
+{
+  "invoice_number": "DM-2025-0014",
+  "supplier": "Atelier Lumiere SAS",
+  "client": null,
+  "issue_date": "2025-11-06",
+  "due_date": "2025-11-27",
+  "subtotal": 3662.23,
+  "tax": 366.22,
+  "total": 4028.45,
+  "currency": "EUR"
+}

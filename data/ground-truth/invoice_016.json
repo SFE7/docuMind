@@ -1,0 +1,11 @@
+{
+  "invoice_number": "FAC-2025-0016",
+  "supplier": "Vektor Hardware GmbH",
+  "client": "Helios Energy Corp.",
+  "issue_date": "2025-01-13",
+  "due_date": "2025-02-03",
+  "subtotal": 2690.98,
+  "tax": 403.65,
+  "total": 3094.63,
+  "currency": "USD"
+}

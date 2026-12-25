@@ -1,0 +1,11 @@
+{
+  "invoice_number": "BILL-2025-0035",
+  "supplier": "Meridian Data Systems",
+  "client": "Tamarind Foods Ltd",
+  "issue_date": "2025-01-21",
+  "due_date": "2025-03-07",
+  "subtotal": 4248.06,
+  "tax": 849.61,
+  "total": 5097.67,
+  "currency": "USD"
+}

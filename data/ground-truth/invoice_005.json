@@ -1,0 +1,11 @@
+{
+  "invoice_number": "BILL-2025-0005",
+  "supplier": "BluePeak Consulting LLC",
+  "client": "Cobalt Robotics",
+  "issue_date": "2025-07-05",
+  "due_date": "2025-07-26",
+  "subtotal": 3256.1,
+  "tax": 488.41,
+  "total": 3744.51,
+  "currency": "GBP"
+}

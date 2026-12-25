@@ -1,0 +1,11 @@
+{
+  "invoice_number": "FAC-2025-0020",
+  "supplier": "Northwind Cloud Services",
+  "client": "Acme Manufacturing Inc.",
+  "issue_date": "2025-11-09",
+  "due_date": "2025-11-23",
+  "subtotal": 2385.17,
+  "tax": 357.78,
+  "total": 2742.95,
+  "currency": "USD"
+}

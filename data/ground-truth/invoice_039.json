@@ -1,0 +1,11 @@
+{
+  "invoice_number": "DM-2025-0039",
+  "supplier": "Harborline Print Co.",
+  "client": "Tamarind Foods Ltd",
+  "issue_date": "2025-08-22",
+  "due_date": "2025-10-21",
+  "subtotal": 3409.28,
+  "tax": 272.74,
+  "total": 3682.02,
+  "currency": "EUR"
+}

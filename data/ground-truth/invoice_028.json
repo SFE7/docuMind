@@ -1,0 +1,11 @@
+{
+  "invoice_number": "INV-2025-0028",
+  "supplier": "Harborline Print Co.",
+  "client": "Orchid Hospitality",
+  "issue_date": "2025-06-16",
+  "due_date": "2025-06-07",
+  "subtotal": 6329.01,
+  "tax": 949.35,
+  "total": 7278.36,
+  "currency": "USD"
+}

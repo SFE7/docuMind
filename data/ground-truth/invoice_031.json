@@ -1,0 +1,11 @@
+{
+  "invoice_number": "BILL-2025-0031",
+  "supplier": "Atelier Lumiere SAS",
+  "client": "Veridian Retail Group",
+  "issue_date": "2025-02-07",
+  "due_date": "2025-04-08",
+  "subtotal": 688.39,
+  "tax": 103.26,
+  "total": 791.65,
+  "currency": "EUR"
+}

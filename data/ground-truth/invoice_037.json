@@ -1,0 +1,11 @@
+{
+  "invoice_number": "BILL-2025-0037",
+  "supplier": "Solstice Design Studio",
+  "client": "Cinder Media GmbH",
+  "issue_date": "2025-07-26",
+  "due_date": "2025-09-24",
+  "subtotal": 2162.77,
+  "tax": 108.14,
+  "total": 2270.91,
+  "currency": "EUR"
+}

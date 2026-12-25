@@ -1,0 +1,11 @@
+{
+  "invoice_number": "BILL-2025-0034",
+  "supplier": "Atelier Lumiere SAS",
+  "client": "Boreal BioLabs",
+  "issue_date": "2025-05-17",
+  "due_date": "2025-06-07",
+  "subtotal": 2495.95,
+  "tax": 199.68,
+  "total": 2695.63,
+  "currency": "GBP"
+}

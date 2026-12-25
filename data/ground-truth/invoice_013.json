@@ -1,0 +1,11 @@
+{
+  "invoice_number": "DM-2025-0013",
+  "supplier": "Meridian Data Systems",
+  "client": "Veridian Retail Group",
+  "issue_date": "2025-04-20",
+  "due_date": "2025-06-19",
+  "subtotal": 5724.03,
+  "tax": 1144.81,
+  "total": 6868.84,
+  "currency": "USD"
+}

@@ -1,0 +1,11 @@
+{
+  "invoice_number": "DM-2025-0023",
+  "supplier": "Vektor Hardware GmbH",
+  "client": "Cinder Media GmbH",
+  "issue_date": "2025-01-15",
+  "due_date": "2025-03-01",
+  "subtotal": 2003.82,
+  "tax": 300.57,
+  "total": 2304.39,
+  "currency": null
+}

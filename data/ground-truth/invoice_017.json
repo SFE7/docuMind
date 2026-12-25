@@ -1,0 +1,11 @@
+{
+  "invoice_number": "FAC-2025-0017",
+  "supplier": "Solstice Design Studio",
+  "client": "Cinder Media GmbH",
+  "issue_date": "2025-06-29",
+  "due_date": "2025-08-28",
+  "subtotal": 4017.76,
+  "tax": 401.78,
+  "total": 4419.54,
+  "currency": "USD"
+}

@@ -1,0 +1,11 @@
+{
+  "invoice_number": "FAC-2025-0038",
+  "supplier": "Kestrel Logistics Ltd",
+  "client": "Cinder Media GmbH",
+  "issue_date": "2025-03-04",
+  "due_date": "2025-03-18",
+  "subtotal": 1576.36,
+  "tax": 236.45,
+  "total": 1789.81,
+  "currency": "EUR"
+}

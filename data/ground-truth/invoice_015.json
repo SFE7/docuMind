@@ -1,0 +1,11 @@
+{
+  "invoice_number": "INV-2025-0015",
+  "supplier": "Northwind Cloud Services",
+  "client": "Veridian Retail Group",
+  "issue_date": "2025-10-07",
+  "due_date": "2025-10-21",
+  "subtotal": 4285.85,
+  "tax": 342.87,
+  "total": 4628.72,
+  "currency": "USD"
+}

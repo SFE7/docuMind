@@ -1,0 +1,11 @@
+{
+  "invoice_number": "BILL-2025-0010",
+  "supplier": "Meridian Data Systems",
+  "client": "Helios Energy Corp.",
+  "issue_date": "2025-05-23",
+  "due_date": "2025-07-07",
+  "subtotal": 1158.85,
+  "tax": 92.71,
+  "total": 1251.56,
+  "currency": "EUR"
+}

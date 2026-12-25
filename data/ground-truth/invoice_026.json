@@ -1,0 +1,11 @@
+{
+  "invoice_number": "INV-2025-0026",
+  "supplier": "Harborline Print Co.",
+  "client": "Boreal BioLabs",
+  "issue_date": "2025-11-18",
+  "due_date": "2025-12-09",
+  "subtotal": 2345.8,
+  "tax": 469.16,
+  "total": 2814.96,
+  "currency": "USD"
+}

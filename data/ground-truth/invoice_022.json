@@ -1,0 +1,11 @@
+{
+  "invoice_number": "BILL-2025-0022",
+  "supplier": "Kestrel Logistics Ltd",
+  "client": "Boreal BioLabs",
+  "issue_date": "2025-07-28",
+  "due_date": "2025-08-27",
+  "subtotal": 8572.54,
+  "tax": 1285.88,
+  "total": 9858.42,
+  "currency": "USD"
+}

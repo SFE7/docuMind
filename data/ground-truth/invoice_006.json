@@ -1,0 +1,11 @@
+{
+  "invoice_number": "FAC-2025-0006",
+  "supplier": "Northwind Cloud Services",
+  "client": "Veridian Retail Group",
+  "issue_date": "2025-05-17",
+  "due_date": "2025-06-16",
+  "subtotal": 2861.55,
+  "tax": 572.31,
+  "total": 3433.86,
+  "currency": "GBP"
+}

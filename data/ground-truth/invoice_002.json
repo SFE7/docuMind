@@ -1,0 +1,11 @@
+{
+  "invoice_number": "DM-2025-0002",
+  "supplier": "Kestrel Logistics Ltd",
+  "client": "Cobalt Robotics",
+  "issue_date": "2025-03-21",
+  "due_date": "2025-04-11",
+  "subtotal": 6704.2,
+  "tax": 670.42,
+  "total": 7374.62,
+  "currency": "EUR"
+}

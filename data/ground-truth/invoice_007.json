@@ -1,0 +1,11 @@
+{
+  "invoice_number": "FAC-2025-0007",
+  "supplier": "Kestrel Logistics Ltd",
+  "client": "Orchid Hospitality",
+  "issue_date": "2025-09-29",
+  "due_date": "2025-10-13",
+  "subtotal": 5399.63,
+  "tax": 1079.93,
+  "total": 6479.56,
+  "currency": "USD"
+}

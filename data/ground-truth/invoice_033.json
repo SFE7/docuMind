@@ -1,0 +1,11 @@
+{
+  "invoice_number": "FAC-2025-0033",
+  "supplier": "Northwind Cloud Services",
+  "client": "Cobalt Robotics",
+  "issue_date": "2025-08-29",
+  "due_date": "2025-09-28",
+  "subtotal": 2150.02,
+  "tax": null,
+  "total": 2580.02,
+  "currency": "EUR"
+}

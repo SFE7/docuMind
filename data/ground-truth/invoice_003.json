@@ -1,0 +1,11 @@
+{
+  "invoice_number": "BILL-2025-0003",
+  "supplier": "Northwind Cloud Services",
+  "client": "Boreal BioLabs",
+  "issue_date": "2025-04-30",
+  "due_date": "2025-05-14",
+  "subtotal": 4119.83,
+  "tax": 205.99,
+  "total": 4325.82,
+  "currency": "EUR"
+}

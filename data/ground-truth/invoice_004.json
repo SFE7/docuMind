@@ -1,0 +1,11 @@
+{
+  "invoice_number": null,
+  "supplier": "Northwind Cloud Services",
+  "client": "Boreal BioLabs",
+  "issue_date": "2025-07-25",
+  "due_date": "2025-08-24",
+  "subtotal": 4043.02,
+  "tax": 404.3,
+  "total": 4447.32,
+  "currency": "USD"
+}

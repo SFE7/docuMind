@@ -1,0 +1,11 @@
+{
+  "invoice_number": "BILL-2025-0001",
+  "supplier": "Atelier Lumiere SAS",
+  "client": "Acme Manufacturing Inc.",
+  "issue_date": "2025-05-06",
+  "due_date": "2025-05-27",
+  "subtotal": 856.71,
+  "tax": 85.67,
+  "total": 942.38,
+  "currency": "GBP"
+}

@@ -1,0 +1,11 @@
+{
+  "invoice_number": "BILL-2025-0036",
+  "supplier": "Atelier Lumiere SAS",
+  "client": "Tamarind Foods Ltd",
+  "issue_date": "2025-06-20",
+  "due_date": "2025-07-20",
+  "subtotal": 3809.94,
+  "tax": 571.49,
+  "total": 4381.43,
+  "currency": "EUR"
+}

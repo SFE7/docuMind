@@ -1,0 +1,11 @@
+{
+  "invoice_number": "FAC-2025-0032",
+  "supplier": "Meridian Data Systems",
+  "client": "Tamarind Foods Ltd",
+  "issue_date": "2025-08-08",
+  "due_date": "2025-09-07",
+  "subtotal": 2723.76,
+  "tax": 544.75,
+  "total": 3268.51,
+  "currency": "EUR"
+}

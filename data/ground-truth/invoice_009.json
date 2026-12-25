@@ -1,0 +1,11 @@
+{
+  "invoice_number": "DM-2025-0009",
+  "supplier": "Meridian Data Systems",
+  "client": "Boreal BioLabs",
+  "issue_date": "2025-10-20",
+  "due_date": null,
+  "subtotal": 5464.37,
+  "tax": 437.15,
+  "total": 5901.52,
+  "currency": "GBP"
+}

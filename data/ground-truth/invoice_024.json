@@ -1,0 +1,11 @@
+{
+  "invoice_number": "INV-2025-0024",
+  "supplier": "Solstice Design Studio",
+  "client": "Orchid Hospitality",
+  "issue_date": "2025-08-04",
+  "due_date": "2025-09-03",
+  "subtotal": 1218.26,
+  "tax": 121.83,
+  "total": 1340.09,
+  "currency": "EUR"
+}

@@ -1,0 +1,11 @@
+{
+  "invoice_number": "DM-2025-0012",
+  "supplier": "Atelier Lumiere SAS",
+  "client": "Helios Energy Corp.",
+  "issue_date": "2025-02-04",
+  "due_date": "2025-02-25",
+  "subtotal": 7373.3,
+  "tax": 1474.66,
+  "total": 8847.96,
+  "currency": "USD"
+}
